@@ -5,6 +5,7 @@ $login_error = '';
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $user = $_POST['username'];
     $pwd = $_POST['password'];
+}
 if (empty($user) || empty($pwd)) {
         $login_error = "Vui lòng nhập cả tên đăng nhập và mật khẩu.";
     } else {
